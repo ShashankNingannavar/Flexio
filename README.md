@@ -120,7 +120,6 @@ npm start
 
 # 📸 Project Preview
 
-> Replace these images with screenshots of your application.
 
 | Home Page | Dashboard |
 |------------|-----------|
